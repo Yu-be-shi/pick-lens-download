@@ -3,7 +3,8 @@
   --bg: #111520;
   --text: #ecf0f7;
   --muted: #b7c5d8;
-  --accent: #a6f0db;
+  --link: #8fc9ff;
+  --keyword: #f4d596;
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.75 system-ui, "Yu Gothic UI", sans-serif; }
@@ -16,11 +17,10 @@ section { margin: 0 0 28px; }
 section p { margin: 8px 0; }
 ol { margin: 0; padding-left: 1.65rem; }
 li { padding-left: .12rem; margin: .3em 0; }
-a { color: var(--accent); text-underline-offset: 3px; }
+a { color: var(--link); text-decoration: underline; text-underline-offset: 3px; }
 a:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
-.download { background: var(--accent); color: #112721; text-decoration: none; display: inline-block; padding: 8px 14px; border-radius: 6px; font-weight: 750; }
-.version { display: inline-block; margin: 0 0 0 10px; color: var(--muted); font-size: .85rem; }
-code { overflow-wrap: anywhere; color: var(--accent); }
+strong, code { color: var(--keyword); }
+code { overflow-wrap: anywhere; }
 dl { margin: 0; }
 dt { font-weight: 700; margin: .5em 0 .15em; }
 dd { margin: 0; }
