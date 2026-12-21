@@ -11,13 +11,11 @@
 <main>
 <header>
 <h1>Pick Lens</h1>
-<a class="download" href="./PickLens-Chrome.zip" download>ZIPをダウンロード</a>
-<p class="version">v0.1.16</p>
-<p><a href="#git">Git版でインストールする方はこちら</a></p>
 </header>
 <section aria-labelledby="install">
 <h2 id="install">ZIP版のインストール</h2>
 <ol>
+<li><a class="download" href="./PickLens-Chrome.zip" download>ZIPをダウンロード</a><span class="version">v0.1.16</span></li>
 <li>保存したZIPを右クリックし、<strong>すべて展開</strong>を選びます。</li>
 <li>Chromeのアドレスバーに <code>chrome://extensions/</code> と入力し、Enterを押します。</li>
 <li><strong>デベロッパー モード</strong>をオンにして、<strong>パッケージ化されていない拡張機能を読み込む</strong>を押します。</li>
@@ -43,13 +41,24 @@
 <p>絞り込み・ひらがな検索補助・表示の不具合を修正は初期状態でオンです。</p>
 </section>
 <section aria-labelledby="update">
-<h2 id="update">更新・削除</h2>
-<dl>
-<dt>ZIP版の更新</dt><dd>新しいZIPを展開し、既存の <code>PickLens-Chrome</code> に中身を上書きします。</dd>
-<dt>Git版の更新</dt><dd>インストール先の <code>Update-PickLens.cmd</code> を開きます。</dd>
-<dt>更新後</dt><dd>拡張機能一覧でPick Lensを再読み込みし、LoLalyticsのタブも再読み込みします。</dd>
-<dt>削除</dt><dd><code>chrome://extensions/</code> でPick Lensを削除し、展開したフォルダーを片付けます。</dd>
-</dl>
+<h2 id="update">更新</h2>
+<ol>
+<li>ファイルを更新します。
+<ul>
+<li><strong>ZIP版：</strong> 新しいZIPを展開し、既存の <code>PickLens-Chrome</code> に中身を上書きします。</li>
+<li><strong>Git版：</strong> インストール先の <code>Update-PickLens.cmd</code> を開きます。</li>
+</ul>
+</li>
+<li>Chromeの拡張機能一覧で Pick Lens を再読み込みします。</li>
+<li>LoLalyticsのタブを再読み込みします。</li>
+</ol>
+</section>
+<section aria-labelledby="uninstall">
+<h2 id="uninstall">削除</h2>
+<ol>
+<li><code>chrome://extensions/</code> で Pick Lens を削除します。</li>
+<li>インストールしたフォルダーを片付けます。</li>
+</ol>
 </section>
 </main>
 </body>
